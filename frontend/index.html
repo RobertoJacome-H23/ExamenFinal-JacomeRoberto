@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Optimizador de Portafolio</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Optimizador de Portafolio de Inversiones</h1>
+      <p>Microservicio + Frontend (Examen Final ESPE)</p>
+      <p>ROBERTO JACOME</p>
+    </header>
+
+    <section class="card">
+      <h2>Parámetros de entrada</h2>
+      <div class="row">
+        <label for="capacidad">Capacidad (presupuesto total):</label>
+        <input id="capacidad" type="number" min="0" value="10000" />
+      </div>
+
+      <div class="projects">
+        <div class="projects-header">
+          <h3>Proyectos</h3>
+          <div class="actions">
+            <button id="btn-add">Agregar proyecto</button>
+            <button id="btn-example1">Cargar Ejemplo 1</button>
+            <button id="btn-example2">Cargar Ejemplo 2</button>
+            <button id="btn-example3">Cargar Ejemplo 3</button>
+            <button id="btn-clear">Limpiar</button>
+          </div>
+        </div>
+
+        <table id="tabla-proyectos">
+          <thead>
+            <tr>
+              <th>Nombre</th>
+              <th>Costo (peso)</th>
+              <th>Ganancia</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="tbody">
+          </tbody>
+        </table>
+      </div>
+
+      <div class="row">
+        <button id="btn-calc">Calcular</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Resultados</h2>
+      <div id="resultado" class="result-card">
+        <p>-- Esperando cálculo --</p>
+      </div>
+
+      <div class="chart-wrapper">
+        <canvas id="grafico" width="1000" height="400" aria-label="Gráfico de barras"></canvas>
+      </div>
+    </section>
+
+    <footer>
+      <small>Hecho para la evaluación – 15/08/2025</small>
+    </footer>
+  </div>
+  <script src="./script.js"></script>
+</body>
+</html>
